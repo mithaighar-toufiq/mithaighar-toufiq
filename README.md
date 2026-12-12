@@ -53,7 +53,7 @@ mithaighar-toufiq@github:~$ status --current
 
 [BUILDING]   TOUSI — an agentic AI ecosystem
 [BUILDING]   TOUSI OS — a custom Android-based operating system
-[SHIPPING]   152 projects, level by level, in sequence
+[SHIPPING]   Projects, level by level, in sequence — and counting
 [LEARNING]   Deeper AI systems, every single day
 [EXPLORING]  Voice AI, automation and robotics
 ```
@@ -62,7 +62,7 @@ mithaighar-toufiq@github:~$ status --current
 mithaighar-toufiq@github:~$ focus --active
 
 01. Building TOUSI and TOUSI OS, agent by agent
-02. Shipping the 152-project programme in sequence
+02. Shipping projects in sequence, batch by batch
 03. AI chatbots for websites and WhatsApp
 04. Full-stack apps with React, Python and FastAPI
 05. Voice AI and automation
@@ -92,12 +92,14 @@ mithaighar-toufiq@github:~$ ls ~/building/
 TOUSI            Agentic AI ecosystem — 25 specialised agents, one system
 TOUSI OS         Custom Android-based operating system, AI at the core
 AI Chatbots      Chatbots and automation for websites and WhatsApp
-152 Projects     Original projects, level by level, in sequence
+Projects         Original projects, level by level, in sequence
 TOUSI Robot      Physical ESP32 companion robot with voice
 MAYA             TV AI assistant for the living room
 Drafuno          Autonomous AI design and engineering agent
 Websites         Full-stack websites and portfolios for clients
 ```
+
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=$.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers) ![Forks](https://img.shields.io/github/forks/mithaighar-toufiq/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Forks)
 
 ### ~/tech-stack
 
