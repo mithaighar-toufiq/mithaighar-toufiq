@@ -1,50 +1,88 @@
 ![terminal](terminal.gif)
 
-```diff
-+ root@tousi:~# whoami
-+ MITHAIGHAR TOUFIQ
-+ root@tousi:~# cat about.txt
-+ role: Full-Stack Developer
-+ role: OS Builder
-+ role: Cyber Security
-+ founder: TOUSI — agentic AI ecosystem
-+ location: Assam, India
-+ languages: English · Hindi · Assamese · Bengali
-+ root@tousi:~# ls ~/building
-+ TOUSI — 25 specialised agents, one system
-+ TOUSI-OS — custom Android-based operating system
-+ AI-Chatbots — websites and WhatsApp
-+ Projects — level by level, in sequence
-+ TOUSI-Robot — ESP32 companion robot with voice
-+ MAYA — TV AI assistant
-+ Drafuno — AI design and engineering agent
-+ Websites — full-stack websites and portfolios
-+ root@tousi:~# stack --list
-+ TypeScript JavaScript Python HTML CSS SQL
-+ React Next.js Node.js FastAPI Tailwind PostgreSQL MongoDB
-+ Git GitHub VS-Code Vercel
-+ root@tousi:~# ./status
-+ [OK] systems online
-+ [OK] building in sequence
-+ root@tousi:~# exit
-+ session closed. built by MITHAIGHAR TOUFIQ
+```bash
+root@tousi:~# ./initialize
+[ OK ] identity loaded
+[ OK ] systems online
+[ OK ] profile session started
+
+root@tousi:~# cat ~/identity
+name       : MITHAIGHAR TOUFIQ
+role       : Full-Stack Developer
+role       : Founder of TOUSI
+role       : AI Systems Builder
+role       : Multi-Agent Systems Developer
+role       : OS Builder
+role       : Voice AI Developer
+role       : Automation Builder
+role       : Cybersecurity Practitioner
+role       : Robotics Builder
+role       : Web Developer
+location   : Assam, India
+languages  : English · Hindi · Assamese · Bengali
+mission    : Build one agentic AI ecosystem — 25 specialised agents, one system.
+
+root@tousi:~# cat ~/philosophy
+principle  : build level by level, in sequence
+principle  : one system, specialised agents
+principle  : automate what repeats
+principle  : learn by building real things
+
+root@tousi:~# status --current
+status     : building TOUSI
+mode       : focused, shipping
+[ OK ] systems online
+[ OK ] building in sequence
+
+root@tousi:~# focus --active
+focus      : agentic AI
+focus      : TOUSI OS
+focus      : voice AI and automation
+focus      : cybersecurity
+
+root@tousi:~# ls ~/projects
+TOUSI/          TOUSI-OS/       AI-Chatbots/    Voice-AI/
+Automation/     TOUSI-Robot/    MAYA/           Drafuno/
+Websites/       Cybersecurity/  Multi-Agent/    Projects/
+
+root@tousi:~# ls ~/building
+TOUSI                  — agentic AI ecosystem, 25 specialised agents, one system
+TOUSI OS               — custom Android-based operating system, AI at the core
+AI Chatbots            — for websites and WhatsApp
+Multi-Agent Systems    — agents that work together
+Voice AI               — voice assistants and voice control
+Automation             — workflows that save time
+Projects               — original projects, level by level, in sequence
+Cybersecurity Projects — defensive tools and labs
+TOUSI Robot            — ESP32 companion robot with voice
+MAYA                   — TV AI assistant
+Drafuno                — AI design and engineering agent
+Websites               — full-stack websites and portfolios for clients
+
+root@tousi:~# stack --list
+languages  : TypeScript · JavaScript · Python · HTML · CSS · SQL
+frameworks : React · Next.js · Node.js · FastAPI · Tailwind
+databases  : PostgreSQL · MongoDB
+tools      : Git · GitHub · VS Code · Vercel
+
+root@tousi:~# cat ~/learning
+learning   : agentic AI architecture
+learning   : operating systems
+learning   : cybersecurity
+learning   : robotics with ESP32
+
+root@tousi:~# cat ~/collaboration
+open to    : AI products · chatbots · automation
+open to    : full-stack websites and portfolios
+contact    : LinkedIn · Instagram · Gmail · Discord
+
+root@tousi:~# echo "Build in sequence. Ship one system."
+Build in sequence. Ship one system.
+
+root@tousi:~# exit
+session closed. built by MITHAIGHAR TOUFIQ
 ```
 
-## What I'm building
-- **TOUSI** — agentic AI ecosystem, 25 specialised agents, one system
-- **TOUSI OS** — custom Android-based operating system, AI at the core
-- **AI Chatbots** — for websites and WhatsApp
-- **Multi-Agent Systems** — agents that work together
-- **Voice AI** — voice assistants and voice control
-- **Automation** — workflows that save time
-- **Projects** — original projects, level by level, in sequence
-- **Cybersecurity Projects** — defensive tools and labs
-- **TOUSI Robot** — ESP32 companion robot with voice
-- **MAYA** — TV AI assistant
-- **Drafuno** — AI design and engineering agent
-- **Websites** — full-stack websites and portfolios for clients
-
-## Tech stack
 ![languages](https://skillicons.dev/icons?i=ts,js,py,html,css)
 
 ![frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,postgres,mongodb)
