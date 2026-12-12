@@ -15,6 +15,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadtofo2301@gmail.com)
 ![Discord](https://img.shields.io/badge/Discord-mithaighartoufiq-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mithaighartoufiq)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Toufiq_ts)
 ![Profile views](https://komarev.com/ghpvc/?username=mithaighar-toufiq&style=for-the-badge&color=0e75b6)
 
 ```bash
