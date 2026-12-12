@@ -1,5 +1,13 @@
 ![terminal](terminal.gif)
 
+```diff
++ root@tousi:~# whoami
++ MITHAIGHAR TOUFIQ
++ root@tousi:~# ./access --granted
++ [OK] identity verified
++ [OK] systems online
+```
+
 ```bash
 mithaighar-toufiq@github:~$ ./initialize-profile.sh
 
