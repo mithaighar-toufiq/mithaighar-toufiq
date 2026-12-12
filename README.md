@@ -1,121 +1,23 @@
-![terminal](terminal.gif)
+# Mithaighar Toufiq
 
-```diff
-+ root@tousi:~# whoami
-+ MITHAIGHAR TOUFIQ
-+ root@tousi:~# ./access --granted
-+ [OK] identity verified
-+ [OK] systems online
-```
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;AI+Chatbot+Builder;Multi-Agent+Systems+Builder;OS+Builder;Founder+of+TOUSI)
 
-```bash
-mithaighar-toufiq@github:~$ ./initialize-profile.sh
+![Full-Stack Developer](https://img.shields.io/badge/Full--Stack_Developer-2563EB?style=for-the-badge) ![AI Chatbot Builder](https://img.shields.io/badge/AI_Chatbot_Builder-9333EA?style=for-the-badge) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-F97316?style=for-the-badge) ![OS Builder](https://img.shields.io/badge/OS_Builder-DC2626?style=for-the-badge) ![Voice AI](https://img.shields.io/badge/Voice_AI-EC4899?style=for-the-badge) ![Robot Builder](https://img.shields.io/badge/Robot_Builder-16A34A?style=for-the-badge) ![Cybersecurity Learner](https://img.shields.io/badge/Cybersecurity_Learner-EAB308?style=for-the-badge) ![Founder of TOUSI](https://img.shields.io/badge/Founder_of_TOUSI-06B6D4?style=for-the-badge)
 
-[ OK ] Loading identity...
-[ OK ] Loading technical interests...
-[ OK ] Loading mission...
-[ OK ] Connecting public repositories...
+I build web apps, AI chatbots and multi-agent systems. Currently building TOUSI, an agentic AI ecosystem, and TOUSI OS, a custom Android-based operating system. Based in Tadipatri, Andhra Pradesh, India. I speak Hindi, Urdu, Telugu, English and Malayalam.
 
-Welcome to the terminal of Mithaighar Toufiq.
+## Currently building
 
-mithaighar-toufiq@github:~$ cat ~/identity
+- **TOUSI** — agentic AI ecosystem, 25 specialised agents, one system
+- **TOUSI OS** — custom Android-based operating system, AI at the core
+- **AI Chatbots** — for websites and WhatsApp
+- **Projects** — original projects, level by level, in sequence
+- **TOUSI Robot** — physical ESP32 companion robot with voice
+- **MAYA** — TV AI assistant
+- **Drafuno** — autonomous AI design and engineering agent
+- **Websites** — full-stack websites and portfolios for clients
 
-name:      Mithaighar Toufiq
-
-roles:
-  - Full-Stack Developer
-  - AI Chatbot Builder
-  - Multi-Agent Systems Builder
-  - OS Builder
-  - Voice AI Builder
-  - Automation Builder
-  - Robot Builder
-  - Cybersecurity Learner
-  - Website and Portfolio Builder
-  - Founder of TOUSI
-
-location:  Tadipatri, Andhra Pradesh, India
-languages: ["Hindi", "Urdu", "Telugu", "English", "Malayalam"]
-
-mission: >
-  Build practical AI products and complete web applications
-  that people can actually use, end to end.
-
-mithaighar-toufiq@github:~$ cat philosophy.txt
-
-Ship real things. One project at a time, in sequence.
-No demos that pretend — working software or nothing.
-
-mithaighar-toufiq@github:~$ status --current
-
-[BUILDING]  TOUSI — an agentic AI ecosystem
-[BUILDING]  TOUSI OS — a custom Android-based operating system
-[SHIPPING]  Projects, level by level, in sequence — and counting
-[LEARNING]  Deeper AI systems, every single day
-[EXPLORING] Voice AI, automation and robotics
-
-mithaighar-toufiq@github:~$ focus --active
-
-01. Building TOUSI and TOUSI OS, agent by agent
-02. Shipping projects in sequence, batch by batch
-03. AI chatbots for websites and WhatsApp
-04. Full-stack apps with React, Python and FastAPI
-05. Voice AI and automation
-06. Creating easier pathways into building with AI
-
-mithaighar-toufiq@github:~$ ls -la projects/
-
-drwxr-xr-x  003-pdf-merger
-drwxr-xr-x  058-password-generator
-drwxr-xr-x  056-basic-expense-tracker
-drwxr-xr-x  009-text-adventure
-drwxr-xr-x  034-coffee-machine
-drwxr-xr-x  022-landing-page
-
-mithaighar-toufiq@github:~$ ls ~/building/
-
-TOUSI       — Agentic AI ecosystem — 25 specialised agents, one system
-TOUSI OS    — Custom Android-based operating system, AI at the core
-AI Chatbots — Chatbots and automation for websites and WhatsApp
-Projects    — Original projects, level by level, in sequence
-TOUSI Robot — Physical ESP32 companion robot with voice
-MAYA        — TV AI assistant for the living room
-Drafuno     — Autonomous AI design and engineering agent
-Websites    — Full-stack websites and portfolios for clients
-
-mithaighar-toufiq@github:~$ stack --list
-
-languages:       TypeScript · JavaScript · Python · HTML · CSS · SQL
-frameworks:      React · Next.js · Node.js · FastAPI · Tailwind CSS · PostgreSQL · MongoDB · REST APIs
-developer-tools: Git · GitHub · VS Code · Vercel
-
-mithaighar-toufiq@github:~$ learning --watch
-
-Agentic AI Systems ............. active
-AI Chatbots .................... active
-Voice AI ....................... active
-Automation ..................... active
-Full-Stack Development ......... active
-System Design .................. active
-Robotics ....................... active
-
-mithaighar-toufiq@github:~$ collaboration --accepted
-
-[YES] AI products
-[YES] Chatbots and automation
-[YES] Full-stack web applications
-[YES] Developer tools
-[YES] Early-stage product experiments
-
-mithaighar-toufiq@github:~$ echo $PROFILE_MESSAGE
-
-"Building agents, shipping projects, one sequence at a time."
-
-mithaighar-toufiq@github:~$ exit
-session closed. built by MITHAIGHAR TOUFIQ
-```
-
-[PDF Merger](https://github.com/mithaighar-toufiq/003-pdf-merger) · [Password Generator](https://github.com/mithaighar-toufiq/058-password-generator) · [Expense Tracker](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) · [Text Adventure](https://github.com/mithaighar-toufiq/009-text-adventure) · [Coffee Machine](https://github.com/mithaighar-toufiq/034-coffee-machine) · [Landing Page](https://github.com/mithaighar-toufiq/022-landing-page)
+## Tech stack
 
 ![languages](https://skillicons.dev/icons?i=ts,js,py,html,css)
 
@@ -123,7 +25,17 @@ session closed. built by MITHAIGHAR TOUFIQ
 
 ![tools](https://skillicons.dev/icons?i=git,github,vscode,vercel)
 
+## GitHub stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=mithaighar-toufiq&show_icons=true&theme=tokyonight)
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=mithaighar-toufiq&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mithaighar-toufiq&layout=compact&theme=tokyonight)
+
 ![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=$.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers) ![Forks](https://img.shields.io/github/forks/mithaighar-toufiq/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Forks)
+
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithaighar-toufiq-66646542b)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mithaighar_toufiq)
@@ -131,5 +43,9 @@ session closed. built by MITHAIGHAR TOUFIQ
 ![Discord](https://img.shields.io/badge/Discord-mithaighartoufiq-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mithaighartoufiq)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Toufiq_ts)
+
+## Projects
+
+[PDF Merger](https://github.com/mithaighar-toufiq/003-pdf-merger) · [Password Generator](https://github.com/mithaighar-toufiq/058-password-generator) · [Expense Tracker](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) · [Text Adventure](https://github.com/mithaighar-toufiq/009-text-adventure) · [Coffee Machine](https://github.com/mithaighar-toufiq/034-coffee-machine) · [Landing Page](https://github.com/mithaighar-toufiq/022-landing-page)
 
 ![Profile views](https://komarev.com/ghpvc/?username=mithaighar-toufiq&style=for-the-badge&color=0e75b6)
