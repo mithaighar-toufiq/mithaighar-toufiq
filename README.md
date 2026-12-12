@@ -18,8 +18,8 @@ role       : Automation Builder
 role       : Cybersecurity Practitioner
 role       : Robotics Builder
 role       : Web Developer
-location   : Assam, India
-languages  : English · Hindi · Assamese · Bengali
+location   : Tadipatri, Andhra Pradesh, India
+languages  : Hindi · Urdu · Telugu · English · Malayalam
 mission    : Build one agentic AI ecosystem — 25 specialised agents, one system.
 
 root@tousi:~# cat ~/philosophy
@@ -94,5 +94,5 @@ session closed. built by MITHAIGHAR TOUFIQ
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadtofo2301@gmail.com)
 ![Discord](https://img.shields.io/badge/Discord-mithaighartoufiq-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
-![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=%24.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers) ![Forks](https://img.shields.io/github/forks/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Forks)
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=%24.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers)
 ![Profile views](https://komarev.com/ghpvc/?username=mithaighar-toufiq&label=Profile%20views&color=0e75b6&style=for-the-badge)
