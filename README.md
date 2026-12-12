@@ -43,6 +43,7 @@ roles:
   - Founder of TOUSI
 
 location: Tadipatri, Andhra Pradesh, India
+languages: ["Hindi", "Urdu", "Telugu", "English", "Malayalam"]
 
 mission: >
   Build practical AI products and complete web applications
