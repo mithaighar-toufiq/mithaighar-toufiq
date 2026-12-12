@@ -1,24 +1,31 @@
 # Mithaighar Toufiq
 
+```text
+████████╗ ██████╗ ██╗   ██╗███████╗██╗
+╚══██╔══╝██╔═══██╗██║   ██║██╔════╝██║
+   ██║   ██║   ██║██║   ██║███████╗██║
+   ██║   ██║   ██║██║   ██║╚════██║██║
+   ██║   ╚██████╔╝╚██████╔╝███████║██║
+   ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝╚═╝
+        AGENTIC AI ECOSYSTEM
+```
+
+```bash
+mithaighar-toufiq@github:~$ ./boot --profile
+[ OK ] identity loaded .......... Mithaighar Toufiq
+[ OK ] role ..................... Full-Stack Developer
+[ OK ] founder .................. TOUSI
+[ OK ] location ................. Tadipatri, Andhra Pradesh, India
+[ OK ] access ................... granted
+```
+
 ```bash
 mithaighar-toufiq@github:~$ whoami
 ```
 
-```text
-name        Mithaighar Toufiq
-role        Full-Stack Developer
-founder     TOUSI — Agentic AI Ecosystem
-location    Tadipatri, Andhra Pradesh, India
-focus       Web apps, AI chatbots, multi-agent systems
-```
-
-```bash
-mithaighar-toufiq@github:~$ cat ./about.md
-```
-
 I build complete products end to end — interface, API, database and
-deployment. My main work is TOUSI, an agentic AI ecosystem made of
-specialised agents that work together, and a 152-project programme
+deployment. My main work is **TOUSI**, an agentic AI ecosystem made of
+specialised agents that work together, and a **152-project programme**
 built sequence-wise across Beginner, Intermediate and Advanced levels.
 
 ```bash
@@ -63,6 +70,7 @@ mithaighar-toufiq@github:~$ contact --list
 [LinkedIn](https://www.linkedin.com/in/mithaighar-toufiq-66646542b) ·
 [Instagram](https://www.instagram.com/mithaighar_toufiq)
 
----
-
-Built by MITHAIGHAR TOUFIQ
+```bash
+mithaighar-toufiq@github:~$ exit
+session closed. built by MITHAIGHAR TOUFIQ
+```
