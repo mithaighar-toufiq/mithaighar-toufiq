@@ -52,6 +52,7 @@ No demos that pretend — working software or nothing.
 mithaighar-toufiq@github:~$ status --current
 
 [BUILDING]   TOUSI — an agentic AI ecosystem
+[BUILDING]   TOUSI OS — a custom Android-based operating system
 [SHIPPING]   152 projects, level by level, in sequence
 [LEARNING]   Deeper AI systems, every single day
 [EXPLORING]  Voice AI, automation and robotics
@@ -60,7 +61,7 @@ mithaighar-toufiq@github:~$ status --current
 ```bash
 mithaighar-toufiq@github:~$ focus --active
 
-01. Building TOUSI, agent by agent
+01. Building TOUSI and TOUSI OS, agent by agent
 02. Shipping the 152-project programme in sequence
 03. AI chatbots for websites and WhatsApp
 04. Full-stack apps with React, Python and FastAPI
