@@ -6,6 +6,13 @@
 
 I build web apps, AI chatbots and multi-agent systems. Currently building TOUSI, an agentic AI ecosystem, and TOUSI OS, a custom Android-based operating system. Based in Tadipatri, Andhra Pradesh, India. I speak Hindi, Urdu, Telugu, English and Malayalam.
 
+## About me
+
+- Based in Tadipatri, Andhra Pradesh, India
+- Languages: Hindi, Urdu, Telugu, English, Malayalam
+- Focus: AI chatbots, multi-agent systems, voice AI, automation, robotics
+- Currently learning: deeper AI systems and cybersecurity
+
 ## Currently building
 
 - **TOUSI** — agentic AI ecosystem, 25 specialised agents, one system
@@ -35,17 +42,13 @@ I build web apps, AI chatbots and multi-agent systems. Currently building TOUSI,
 
 ![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=$.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers) ![Forks](https://img.shields.io/github/forks/mithaighar-toufiq/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Forks)
 
-## Connect
+![Trophies](https://github-profile-trophy.vercel.app/?username=mithaighar-toufiq&theme=tokyonight&no-frame=true&column=7)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mithaighar-toufiq&theme=tokyo-night)
+
+## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithaighar-toufiq-66646542b)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mithaighar_toufiq)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadtofo2301@gmail.com)
 ![Discord](https://img.shields.io/badge/Discord-mithaighartoufiq-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mithaighartoufiq)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Toufiq_ts)
-
-## Projects
-
-[PDF Merger](https://github.com/mithaighar-toufiq/003-pdf-merger) · [Password Generator](https://github.com/mithaighar-toufiq/058-password-generator) · [Expense Tracker](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) · [Text Adventure](https://github.com/mithaighar-toufiq/009-text-adventure) · [Coffee Machine](https://github.com/mithaighar-toufiq/034-coffee-machine) · [Landing Page](https://github.com/mithaighar-toufiq/022-landing-page)
-
-![Profile views](https://komarev.com/ghpvc/?username=mithaighar-toufiq&style=for-the-badge&color=0e75b6)
