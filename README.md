@@ -116,6 +116,12 @@ drwxr-xr-x  Websites
 
 [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/058-password-generator)
 
+[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/140-basic-to-do) [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/144-treasure-island)
+
+[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/151-blackjack) [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/001-inventory-management)
+
+[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/005-social-automation-simulator) [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/007-real-estate)
+
 </div>
 
 ```bash
