@@ -84,6 +84,21 @@ drwxr-xr-x  022-landing-page
 
 [PDF Merger](https://github.com/mithaighar-toufiq/003-pdf-merger) · [Password Generator](https://github.com/mithaighar-toufiq/058-password-generator) · [Expense Tracker](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) · [Text Adventure](https://github.com/mithaighar-toufiq/009-text-adventure) · [Coffee Machine](https://github.com/mithaighar-toufiq/034-coffee-machine) · [Landing Page](https://github.com/mithaighar-toufiq/022-landing-page)
 
+### ~/building
+
+```bash
+mithaighar-toufiq@github:~$ ls ~/building/
+
+TOUSI            Agentic AI ecosystem — 25 specialised agents, one system
+TOUSI OS         Custom Android-based operating system, AI at the core
+AI Chatbots      Chatbots and automation for websites and WhatsApp
+152 Projects     Original projects, level by level, in sequence
+TOUSI Robot      Physical ESP32 companion robot with voice
+MAYA             TV AI assistant for the living room
+Drafuno          Autonomous AI design and engineering agent
+Websites         Full-stack websites and portfolios for clients
+```
+
 ### ~/tech-stack
 
 ```bash
