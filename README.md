@@ -4,19 +4,43 @@
 + root@tousi:~# whoami
 + MITHAIGHAR TOUFIQ
 + root@tousi:~# cat /etc/identity
-+ role: Full-Stack Developer | AI Chatbot Builder | OS Builder
++ role: Full-Stack Developer | AI Chatbot Builder | Multi-Agent Systems Builder
++ role: OS Builder | Voice AI Builder | Automation Builder | Robot Builder
++ role: Cybersecurity Learner | Website and Portfolio Builder
 + founder: TOUSI — Agentic AI Ecosystem
 + location: Tadipatri, Andhra Pradesh, India
 + languages: Hindi, Urdu, Telugu, English, Malayalam
 + root@tousi:~# ls /building
-+ TOUSI  TOUSI-OS  AI-Chatbots  Projects  Robot  MAYA  Drafuno  Websites
++ TOUSI — 25 specialised agents, one system
++ TOUSI-OS — custom Android-based operating system
++ AI-Chatbots — websites and WhatsApp
++ Projects — level by level, in sequence
++ TOUSI-Robot — ESP32 companion robot with voice
++ MAYA — TV AI assistant
++ Drafuno — AI design and engineering agent
++ Websites — full-stack websites and portfolios
++ root@tousi:~# stack --list
++ TypeScript JavaScript Python HTML CSS SQL
++ React Next.js Node.js FastAPI Tailwind PostgreSQL MongoDB
++ Git GitHub VS-Code Vercel
 + root@tousi:~# ./status
 + [OK] systems online
 + [OK] building in sequence
++ root@tousi:~# exit
++ session closed. built by MITHAIGHAR TOUFIQ
 ```
 
-I build web apps, AI chatbots, multi-agent systems, voice AI, automation and robotics. Currently building TOUSI and TOUSI OS. Learning cybersecurity.
+## What I'm building
+- TOUSI — 25 specialised agents, one system
+- TOUSI-OS — custom Android-based operating system
+- AI-Chatbots — websites and WhatsApp
+- Projects — level by level, in sequence
+- TOUSI-Robot — ESP32 companion robot with voice
+- MAYA — TV AI assistant
+- Drafuno — AI design and engineering agent
+- Websites — full-stack websites and portfolios
 
+## Tech stack
 ![languages](https://skillicons.dev/icons?i=ts,js,py,html,css)
 
 ![frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,postgres,mongodb)
