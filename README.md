@@ -1,30 +1,141 @@
 ![terminal](terminal.gif)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithaighar-toufiq-66646542b)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mithaighar_toufiq)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadtofo2301@gmail.com)
+![Discord](https://img.shields.io/badge/Discord-mithaighartoufiq-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mithaighartoufiq)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Toufiq_ts)
+
 ```bash
-mithaighar-toufiq@github:~$ whoami
-Mithaighar Toufiq
-Full-Stack Developer | AI Chatbot Builder | Founder of TOUSI
-Tadipatri, Andhra Pradesh, India
+mithaighar-toufiq@github:~$ ./initialize-profile.sh
+
+[ OK ] Loading identity...
+[ OK ] Loading technical interests...
+[ OK ] Loading mission...
+[ OK ] Connecting public repositories...
+
+Welcome to the terminal of Mithaighar Toufiq.
+```
+
+### ~/identity
+
+```text
+name: Mithaighar Toufiq
+
+roles:
+  - Full-Stack Developer
+  - AI Chatbot Builder
+  - Multi-Agent Systems Builder
+  - Founder of TOUSI
+
+location: Tadipatri, Andhra Pradesh, India
 languages: ["Hindi", "Urdu", "Telugu", "English", "Malayalam"]
 
+mission: >
+  Build practical AI products and complete web applications
+  that people can actually use, end to end.
+```
+
+```bash
+mithaighar-toufiq@github:~/identity$ cat philosophy.txt
+```
+
+```text
+Ship real things. One project at a time, in sequence.
+No demos that pretend — working software or nothing.
+```
+
+### ~/system-status
+
+```bash
 mithaighar-toufiq@github:~$ status --current
+
 [BUILDING]   TOUSI — an agentic AI ecosystem
 [SHIPPING]   152 projects, level by level, in sequence
 [LEARNING]   Deeper AI systems, every single day
 [EXPLORING]  Voice AI, automation and robotics
+```
 
+```bash
+mithaighar-toufiq@github:~$ focus --active
+
+01. Building TOUSI, agent by agent
+02. Shipping the 152-project programme in sequence
+03. AI chatbots for websites and WhatsApp
+04. Full-stack apps with React, Python and FastAPI
+05. Voice AI and automation
+06. Creating easier pathways into building with AI
+```
+
+### ~/projects
+
+```bash
+mithaighar-toufiq@github:~$ ls -la projects/
+
+drwxr-xr-x  003-pdf-merger
+drwxr-xr-x  058-password-generator
+drwxr-xr-x  056-basic-expense-tracker
+drwxr-xr-x  009-text-adventure
+drwxr-xr-x  034-coffee-machine
+drwxr-xr-x  022-landing-page
+```
+
+[PDF Merger](https://github.com/mithaighar-toufiq/003-pdf-merger) · [Password Generator](https://github.com/mithaighar-toufiq/058-password-generator) · [Expense Tracker](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) · [Text Adventure](https://github.com/mithaighar-toufiq/009-text-adventure) · [Coffee Machine](https://github.com/mithaighar-toufiq/034-coffee-machine) · [Landing Page](https://github.com/mithaighar-toufiq/022-landing-page)
+
+### ~/tech-stack
+
+```bash
 mithaighar-toufiq@github:~$ stack --list
-TypeScript  JavaScript  Python
-React  Next.js  Node.js  FastAPI  Tailwind CSS
-PostgreSQL  MongoDB  Git  Vercel
+```
 
-mithaighar-toufiq@github:~$ contact --list
-linkedin:  linkedin.com/in/mithaighar-toufiq-66646542b
-x:         x.com/Toufiq_ts
-telegram:  t.me/mithaighartoufiq
-discord:   mithaighartoufiq
-email:     mohammadtofo2301@gmail.com
+**languages**
 
+TypeScript · JavaScript · Python · HTML · CSS · SQL
+
+**frameworks**
+
+React · Next.js · Node.js · FastAPI · Tailwind CSS · PostgreSQL · MongoDB · REST APIs
+
+**developer-tools**
+
+Git · GitHub · VS Code · Vercel
+
+---
+
+```bash
+mithaighar-toufiq@github:~$ learning --watch
+
+Agentic AI Systems ............. active
+AI Chatbots .................... active
+Voice AI ....................... active
+Automation ..................... active
+Full-Stack Development ......... active
+System Design .................. active
+Robotics ....................... active
+```
+
+```bash
+mithaighar-toufiq@github:~$ collaboration --accepted
+
+[YES] AI products
+[YES] Chatbots and automation
+[YES] Full-stack web applications
+[YES] Developer tools
+[YES] Early-stage product experiments
+```
+
+---
+
+```bash
+mithaighar-toufiq@github:~$ echo $PROFILE_MESSAGE
+
+"Building agents, shipping projects, one sequence at a time."
+```
+
+![Profile views](https://komarev.com/ghpvc/?username=mithaighar-toufiq&style=for-the-badge&color=0e75b6)
+
+```bash
 mithaighar-toufiq@github:~$ exit
 session closed. built by MITHAIGHAR TOUFIQ
 ```
