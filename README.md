@@ -1,21 +1,22 @@
-# Mithaighar Toufiq
-### Founder, TOUSI — Agentic AI Ecosystem
+![terminal](terminal.gif)
 
-I'm building TOUSI, an agentic AI ecosystem, and TOUSI OS, a custom Android-based operating system with AI at the core.
+```diff
++ root@tousi:~# whoami
++ MITHAIGHAR TOUFIQ
++ root@tousi:~# cat /etc/identity
++ role: Full-Stack Developer | AI Chatbot Builder | OS Builder
++ founder: TOUSI — Agentic AI Ecosystem
++ location: Tadipatri, Andhra Pradesh, India
++ languages: Hindi, Urdu, Telugu, English, Malayalam
++ root@tousi:~# ls /building
++ TOUSI  TOUSI-OS  AI-Chatbots  Projects  Robot  MAYA  Drafuno  Websites
++ root@tousi:~# ./status
++ [OK] systems online
++ [OK] building in sequence
+```
 
-I'm a full-stack developer from Tadipatri, Andhra Pradesh, India. I build web apps, AI chatbots, multi-agent systems, voice AI, automation and robotics. I'm also learning cybersecurity. I speak Hindi, Urdu, Telugu, English and Malayalam.
+I build web apps, AI chatbots, multi-agent systems, voice AI, automation and robotics. Currently building TOUSI and TOUSI OS. Learning cybersecurity.
 
-## What I'm building
-- **TOUSI** — 25 specialised agents, one system
-- **TOUSI OS** — custom Android-based operating system
-- **AI Chatbots** — for websites and WhatsApp
-- **Projects** — original projects, level by level, in sequence
-- **TOUSI Robot** — ESP32 companion robot with voice
-- **MAYA** — TV AI assistant
-- **Drafuno** — AI design and engineering agent
-- **Websites** — full-stack websites and portfolios for clients
-
-## Tech stack
 ![languages](https://skillicons.dev/icons?i=ts,js,py,html,css)
 
 ![frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,postgres,mongodb)
