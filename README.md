@@ -42,10 +42,6 @@ I build web apps, AI chatbots and multi-agent systems. Currently building TOUSI,
 
 ![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=$.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers) ![Forks](https://img.shields.io/github/forks/mithaighar-toufiq/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Forks)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=mithaighar-toufiq&theme=tokyonight&no-frame=true&column=7)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mithaighar-toufiq&theme=tokyo-night)
-
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithaighar-toufiq-66646542b)
