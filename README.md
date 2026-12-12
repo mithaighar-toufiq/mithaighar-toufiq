@@ -108,6 +108,16 @@ drwxr-xr-x  Drafuno
 drwxr-xr-x  Websites
 ```
 
+<div align="center">
+
+[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/003-pdf-merger) [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/009-text-adventure)
+
+[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/022-landing-page) [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/034-coffee-machine)
+
+[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) [![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithaighar-toufiq/058-password-generator)
+
+</div>
+
 ```bash
 mithaighar-toufiq@github:~/projects$ cat building.txt
 
