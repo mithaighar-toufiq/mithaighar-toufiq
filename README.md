@@ -1,21 +1,21 @@
-Hi, I'm Mithaighar Toufiq.
+# Mithaighar Toufiq
+### Founder, TOUSI — Agentic AI Ecosystem
 
-I'm a full-stack developer from Tadipatri, Andhra Pradesh. I build web apps, AI chatbots and multi-agent systems. Right now I'm building TOUSI, an agentic AI ecosystem, and TOUSI OS, a custom Android-based operating system.
+I'm building TOUSI, an agentic AI ecosystem, and TOUSI OS, a custom Android-based operating system with AI at the core.
 
-I also work on voice AI, automation and robotics, and I'm learning cybersecurity. I speak Hindi, Urdu, Telugu, English and Malayalam.
+I'm a full-stack developer from Tadipatri, Andhra Pradesh, India. I build web apps, AI chatbots, multi-agent systems, voice AI, automation and robotics. I'm also learning cybersecurity. I speak Hindi, Urdu, Telugu, English and Malayalam.
 
-What I'm building:
-- TOUSI — 25 specialised agents, one system
-- TOUSI OS — custom Android-based OS with AI at the core
-- AI chatbots for websites and WhatsApp
-- Original projects, level by level, in sequence
-- TOUSI Robot — ESP32 companion robot with voice
-- MAYA — TV AI assistant
-- Drafuno — AI design and engineering agent
-- Websites and portfolios for clients
+## What I'm building
+- **TOUSI** — 25 specialised agents, one system
+- **TOUSI OS** — custom Android-based operating system
+- **AI Chatbots** — for websites and WhatsApp
+- **Projects** — original projects, level by level, in sequence
+- **TOUSI Robot** — ESP32 companion robot with voice
+- **MAYA** — TV AI assistant
+- **Drafuno** — AI design and engineering agent
+- **Websites** — full-stack websites and portfolios for clients
 
-Tools I use: TypeScript, JavaScript, Python, React, Next.js, Node.js, FastAPI, Tailwind CSS, PostgreSQL, MongoDB
-
+## Tech stack
 ![languages](https://skillicons.dev/icons?i=ts,js,py,html,css)
 
 ![frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,postgres,mongodb)
