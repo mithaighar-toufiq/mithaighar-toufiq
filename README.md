@@ -27,6 +27,12 @@ roles:
   - Full-Stack Developer
   - AI Chatbot Builder
   - Multi-Agent Systems Builder
+  - OS Builder
+  - Voice AI Builder
+  - Automation Builder
+  - Robot Builder
+  - Cybersecurity Learner
+  - Website and Portfolio Builder
   - Founder of TOUSI
 
 location: Tadipatri, Andhra Pradesh, India
