@@ -93,13 +93,19 @@ mithaighar-toufiq@github:~$ stack --list
 
 TypeScript · JavaScript · Python · HTML · CSS · SQL
 
+![languages](https://skillicons.dev/icons?i=ts,js,py,html,css)
+
 **frameworks**
 
 React · Next.js · Node.js · FastAPI · Tailwind CSS · PostgreSQL · MongoDB · REST APIs
 
+![frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,postgres,mongodb)
+
 **developer-tools**
 
 Git · GitHub · VS Code · Vercel
+
+![tools](https://skillicons.dev/icons?i=git,github,vscode,vercel)
 
 ---
 
