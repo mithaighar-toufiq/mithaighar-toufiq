@@ -18,9 +18,9 @@ mithaighar-toufiq@github:~$ ./initialize-profile.sh
 Welcome to the terminal of Mithaighar Toufiq.
 ```
 
-### ~/identity
+```bash
+mithaighar-toufiq@github:~$ cat ~/identity
 
-```text
 name: Mithaighar Toufiq
 
 roles:
@@ -52,9 +52,9 @@ Ship real things. One project at a time, in sequence.
 No demos that pretend — working software or nothing.
 ```
 
-### ~/system-status
-
 ```bash
+mithaighar-toufiq@github:~$ cat ~/system-status
+
 mithaighar-toufiq@github:~$ status --current
 
 [BUILDING]   TOUSI — an agentic AI ecosystem
@@ -75,9 +75,9 @@ mithaighar-toufiq@github:~$ focus --active
 06. Creating easier pathways into building with AI
 ```
 
-### ~/projects
-
 ```bash
+mithaighar-toufiq@github:~$ cat ~/projects
+
 mithaighar-toufiq@github:~$ ls -la projects/
 
 drwxr-xr-x  003-pdf-merger
@@ -90,9 +90,9 @@ drwxr-xr-x  022-landing-page
 
 [PDF Merger](https://github.com/mithaighar-toufiq/003-pdf-merger) · [Password Generator](https://github.com/mithaighar-toufiq/058-password-generator) · [Expense Tracker](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) · [Text Adventure](https://github.com/mithaighar-toufiq/009-text-adventure) · [Coffee Machine](https://github.com/mithaighar-toufiq/034-coffee-machine) · [Landing Page](https://github.com/mithaighar-toufiq/022-landing-page)
 
-### ~/building
-
 ```bash
+mithaighar-toufiq@github:~$ cat ~/building
+
 mithaighar-toufiq@github:~$ ls ~/building/
 
 TOUSI            Agentic AI ecosystem — 25 specialised agents, one system
@@ -107,9 +107,9 @@ Websites         Full-stack websites and portfolios for clients
 
 ![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=$.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers) ![Forks](https://img.shields.io/github/forks/mithaighar-toufiq/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Forks)
 
-### ~/tech-stack
-
 ```bash
+mithaighar-toufiq@github:~$ cat ~/tech-stack
+
 mithaighar-toufiq@github:~$ stack --list
 ```
 
