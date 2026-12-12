@@ -1,109 +1,111 @@
 ![terminal](terminal.gif)
 
-mithaighar-toufiq@github:~$ ./initialize-profile.sh<br>
-<br>
-[ OK ] Loading identity...<br>
-[ OK ] Loading technical interests...<br>
-[ OK ] Loading mission...<br>
-[ OK ] Connecting public repositories...<br>
-<br>
-Welcome to the terminal of Mithaighar Toufiq.<br>
+```bash
+mithaighar-toufiq@github:~$ ./initialize-profile.sh
 
-mithaighar-toufiq@github:~$ cat ~/identity<br>
-<br>
-name: Mithaighar Toufiq<br>
-<br>
-roles:<br>
-\- Full-Stack Developer<br>
-\- AI Chatbot Builder<br>
-\- Multi-Agent Systems Builder<br>
-\- OS Builder<br>
-\- Voice AI Builder<br>
-\- Automation Builder<br>
-\- Robot Builder<br>
-\- Cybersecurity Learner<br>
-\- Website and Portfolio Builder<br>
-\- Founder of TOUSI<br>
-<br>
-location: Tadipatri, Andhra Pradesh, India<br>
-languages: ["Hindi", "Urdu", "Telugu", "English", "Malayalam"]<br>
-<br>
-mission: ><br>
-Build practical AI products and complete web applications<br>
-that people can actually use, end to end.<br>
+[ OK ] Loading identity...
+[ OK ] Loading technical interests...
+[ OK ] Loading mission...
+[ OK ] Connecting public repositories...
 
-mithaighar-toufiq@github:~$ cat philosophy.txt<br>
-<br>
-Ship real things. One project at a time, in sequence.<br>
-No demos that pretend — working software or nothing.<br>
+Welcome to the terminal of Mithaighar Toufiq.
 
-mithaighar-toufiq@github:~$ status --current<br>
-<br>
-[BUILDING] TOUSI — an agentic AI ecosystem<br>
-[BUILDING] TOUSI OS — a custom Android-based operating system<br>
-[SHIPPING] Projects, level by level, in sequence — and counting<br>
-[LEARNING] Deeper AI systems, every single day<br>
-[EXPLORING] Voice AI, automation and robotics<br>
+mithaighar-toufiq@github:~$ cat ~/identity
 
-mithaighar-toufiq@github:~$ focus --active<br>
-<br>
-01\. Building TOUSI and TOUSI OS, agent by agent<br>
-02\. Shipping projects in sequence, batch by batch<br>
-03\. AI chatbots for websites and WhatsApp<br>
-04\. Full-stack apps with React, Python and FastAPI<br>
-05\. Voice AI and automation<br>
-06\. Creating easier pathways into building with AI<br>
+name:      Mithaighar Toufiq
 
-mithaighar-toufiq@github:~$ ls -la projects/<br>
-<br>
-drwxr-xr-x 003-pdf-merger<br>
-drwxr-xr-x 058-password-generator<br>
-drwxr-xr-x 056-basic-expense-tracker<br>
-drwxr-xr-x 009-text-adventure<br>
-drwxr-xr-x 034-coffee-machine<br>
-drwxr-xr-x 022-landing-page<br>
+roles:
+  - Full-Stack Developer
+  - AI Chatbot Builder
+  - Multi-Agent Systems Builder
+  - OS Builder
+  - Voice AI Builder
+  - Automation Builder
+  - Robot Builder
+  - Cybersecurity Learner
+  - Website and Portfolio Builder
+  - Founder of TOUSI
 
-mithaighar-toufiq@github:~$ ls ~/building/<br>
-<br>
-TOUSI — Agentic AI ecosystem — 25 specialised agents, one system<br>
-TOUSI OS — Custom Android-based operating system, AI at the core<br>
-AI Chatbots — Chatbots and automation for websites and WhatsApp<br>
-Projects — Original projects, level by level, in sequence<br>
-TOUSI Robot — Physical ESP32 companion robot with voice<br>
-MAYA — TV AI assistant for the living room<br>
-Drafuno — Autonomous AI design and engineering agent<br>
-Websites — Full-stack websites and portfolios for clients<br>
+location:  Tadipatri, Andhra Pradesh, India
+languages: ["Hindi", "Urdu", "Telugu", "English", "Malayalam"]
 
-mithaighar-toufiq@github:~$ stack --list<br>
-<br>
-languages: TypeScript · JavaScript · Python · HTML · CSS · SQL<br>
-frameworks: React · Next.js · Node.js · FastAPI · Tailwind CSS · PostgreSQL · MongoDB · REST APIs<br>
-developer-tools: Git · GitHub · VS Code · Vercel<br>
+mission: >
+  Build practical AI products and complete web applications
+  that people can actually use, end to end.
 
-mithaighar-toufiq@github:~$ learning --watch<br>
-<br>
-Agentic AI Systems ............. active<br>
-AI Chatbots .................... active<br>
-Voice AI ....................... active<br>
-Automation ..................... active<br>
-Full-Stack Development ......... active<br>
-System Design .................. active<br>
-Robotics ....................... active<br>
+mithaighar-toufiq@github:~$ cat philosophy.txt
 
-mithaighar-toufiq@github:~$ collaboration --accepted<br>
-<br>
-[YES] AI products<br>
-[YES] Chatbots and automation<br>
-[YES] Full-stack web applications<br>
-[YES] Developer tools<br>
-[YES] Early-stage product experiments<br>
+Ship real things. One project at a time, in sequence.
+No demos that pretend — working software or nothing.
 
-mithaighar-toufiq@github:~$ echo $PROFILE_MESSAGE<br>
-<br>
-"Building agents, shipping projects, one sequence at a time."<br>
+mithaighar-toufiq@github:~$ status --current
 
-mithaighar-toufiq@github:~$ exit<br>
-session closed. built by MITHAIGHAR TOUFIQ<br>
+[BUILDING]  TOUSI — an agentic AI ecosystem
+[BUILDING]  TOUSI OS — a custom Android-based operating system
+[SHIPPING]  Projects, level by level, in sequence — and counting
+[LEARNING]  Deeper AI systems, every single day
+[EXPLORING] Voice AI, automation and robotics
+
+mithaighar-toufiq@github:~$ focus --active
+
+01. Building TOUSI and TOUSI OS, agent by agent
+02. Shipping projects in sequence, batch by batch
+03. AI chatbots for websites and WhatsApp
+04. Full-stack apps with React, Python and FastAPI
+05. Voice AI and automation
+06. Creating easier pathways into building with AI
+
+mithaighar-toufiq@github:~$ ls -la projects/
+
+drwxr-xr-x  003-pdf-merger
+drwxr-xr-x  058-password-generator
+drwxr-xr-x  056-basic-expense-tracker
+drwxr-xr-x  009-text-adventure
+drwxr-xr-x  034-coffee-machine
+drwxr-xr-x  022-landing-page
+
+mithaighar-toufiq@github:~$ ls ~/building/
+
+TOUSI       — Agentic AI ecosystem — 25 specialised agents, one system
+TOUSI OS    — Custom Android-based operating system, AI at the core
+AI Chatbots — Chatbots and automation for websites and WhatsApp
+Projects    — Original projects, level by level, in sequence
+TOUSI Robot — Physical ESP32 companion robot with voice
+MAYA        — TV AI assistant for the living room
+Drafuno     — Autonomous AI design and engineering agent
+Websites    — Full-stack websites and portfolios for clients
+
+mithaighar-toufiq@github:~$ stack --list
+
+languages:       TypeScript · JavaScript · Python · HTML · CSS · SQL
+frameworks:      React · Next.js · Node.js · FastAPI · Tailwind CSS · PostgreSQL · MongoDB · REST APIs
+developer-tools: Git · GitHub · VS Code · Vercel
+
+mithaighar-toufiq@github:~$ learning --watch
+
+Agentic AI Systems ............. active
+AI Chatbots .................... active
+Voice AI ....................... active
+Automation ..................... active
+Full-Stack Development ......... active
+System Design .................. active
+Robotics ....................... active
+
+mithaighar-toufiq@github:~$ collaboration --accepted
+
+[YES] AI products
+[YES] Chatbots and automation
+[YES] Full-stack web applications
+[YES] Developer tools
+[YES] Early-stage product experiments
+
+mithaighar-toufiq@github:~$ echo $PROFILE_MESSAGE
+
+"Building agents, shipping projects, one sequence at a time."
+
+mithaighar-toufiq@github:~$ exit
+session closed. built by MITHAIGHAR TOUFIQ
+```
 
 [PDF Merger](https://github.com/mithaighar-toufiq/003-pdf-merger) · [Password Generator](https://github.com/mithaighar-toufiq/058-password-generator) · [Expense Tracker](https://github.com/mithaighar-toufiq/056-basic-expense-tracker) · [Text Adventure](https://github.com/mithaighar-toufiq/009-text-adventure) · [Coffee Machine](https://github.com/mithaighar-toufiq/034-coffee-machine) · [Landing Page](https://github.com/mithaighar-toufiq/022-landing-page)
 
