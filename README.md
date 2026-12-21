@@ -332,25 +332,41 @@ drwxr-xr-x  Websites
 
 ```bash
 mithaighar-toufiq@github:~/projects$ cat building.txt
-
-TOUSI — agentic AI ecosystem, 25 specialised agents, one system
-TOUSI OS — custom Android 15 / AOSP operating system in development, de-Googled, AI at the core
-280 Projects — Beginner 54, Intermediate 89, Advanced 57, Cybersecurity 50, AI 30, built in sequence
-AI Chatbots — for websites and WhatsApp
-Multi-Agent Systems — agents that work together
-Voice AI — voice assistants and voice control
-Automation — workflows that save time
-Cybersecurity Projects — defensive tools and labs, authorized testing only
-TOUSI Robot — ESP32 companion robot with voice
-TOUSI Dongle — custom ESP32-S3 security research dongle for TOUSI OS (CC1101, NRF24, LoRa, IR, GPS, RFID), authorized lab testing
-Car AI — smart automotive interface and AI assistant
-Air Keyboard — gesture-controlled computing (Python, OpenCV, MediaPipe)
-MAYA — TV AI assistant
-Drafuno — AI design and engineering agent
-Vanish by Mithaighar Toufiq — Google Meet extension
-Spidey Cam — smart CCTV recording and search box (in development)
-Websites — full-stack websites and portfolios, incl. Taskin C (architect, Dubai) and Retro Spice Cafe
 ```
+
+![TOUSI](https://img.shields.io/badge/TOUSI-00C853?style=flat-square) agentic AI ecosystem, 25 specialised agents, one system
+
+![TOUSI OS](https://img.shields.io/badge/TOUSI_OS-0e75b6?style=flat-square) custom Android 15 / AOSP operating system in development, de-Googled, AI at the core
+
+![280 Projects](https://img.shields.io/badge/280_Projects-00C853?style=flat-square) Beginner 54, Intermediate 89, Advanced 57, Cybersecurity 50, AI 30, built in sequence
+
+![AI Chatbots](https://img.shields.io/badge/AI_Chatbots-00C853?style=flat-square) for websites and WhatsApp
+
+![Multi-Agent Systems](https://img.shields.io/badge/Multi-Agent_Systems-00C853?style=flat-square) agents that work together
+
+![Voice AI](https://img.shields.io/badge/Voice_AI-00C853?style=flat-square) voice assistants and voice control
+
+![Automation](https://img.shields.io/badge/Automation-00C853?style=flat-square) workflows that save time
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-B71C1C?style=flat-square) defensive tools and labs, authorized testing only
+
+![TOUSI Robot](https://img.shields.io/badge/TOUSI_Robot-FFB000?style=flat-square) ESP32 companion robot with voice
+
+![TOUSI Dongle](https://img.shields.io/badge/TOUSI_Dongle-B71C1C?style=flat-square) custom ESP32-S3 security research dongle for TOUSI OS (CC1101, NRF24, LoRa, IR, GPS, RFID), authorized lab testing
+
+![Car AI](https://img.shields.io/badge/Car_AI-0e75b6?style=flat-square) smart automotive interface and AI assistant
+
+![Air Keyboard](https://img.shields.io/badge/Air_Keyboard-0e75b6?style=flat-square) gesture-controlled computing (Python, OpenCV, MediaPipe)
+
+![MAYA](https://img.shields.io/badge/MAYA-0e75b6?style=flat-square) TV AI assistant
+
+![Drafuno](https://img.shields.io/badge/Drafuno-D4AF37?style=flat-square) AI design and engineering agent
+
+![Vanish](https://img.shields.io/badge/Vanish-D4AF37?style=flat-square) Vanish by Mithaighar Toufiq — Google Meet extension
+
+![Spidey Cam](https://img.shields.io/badge/Spidey_Cam-FFB000?style=flat-square) smart CCTV recording and search box (in development)
+
+![Websites](https://img.shields.io/badge/Websites-D4AF37?style=flat-square) full-stack websites and portfolios, incl. Taskin C (architect, Dubai) and Retro Spice Cafe
 
 ## `~/tech-stack`
 
