@@ -10,6 +10,8 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mithaighar_toufiq)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadtofo2301@gmail.com)
 ![Discord](https://img.shields.io/badge/Discord-mithaighartoufiq-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mithaighartoufiq)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Toufiq_ts)
 
 ![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mithaighar-toufiq&query=%24.public_repos&label=Repositories&color=0e75b6&style=for-the-badge) ![Stars](https://img.shields.io/github/stars/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Stars) ![Followers](https://img.shields.io/github/followers/mithaighar-toufiq?style=for-the-badge&color=0e75b6&label=Followers)
 
@@ -54,6 +56,12 @@ languages:
   - English
   - Malayalam
 
+family_businesses:
+  - ASTRA Roofing Sheets
+  - MGM Engineering Works
+
+education: Preparing for BCA in Cybersecurity and Cloud (2027)
+
 mission: >
   Build one agentic AI ecosystem — 25 specialised agents, one system.
 ```
@@ -75,6 +83,7 @@ mithaighar-toufiq@github:~$ status --current
 [BUILDING]  TOUSI — focused, shipping
 [LEADING]   TOUSI — Agentic AI Ecosystem
 [EXPLORING] Agentic AI, TOUSI OS, Voice AI and automation, Cybersecurity
+[SHIPPED]   280 projects built in sequence — Beginner 54, Intermediate 89, Advanced 57, Cybersecurity 50, AI 30
 [OPEN TO]   AI products, chatbots, automation, full-stack websites and portfolios
 ```
 
@@ -103,8 +112,13 @@ drwxr-xr-x  Automation
 drwxr-xr-x  Projects
 drwxr-xr-x  Cybersecurity-Projects
 drwxr-xr-x  TOUSI-Robot
+drwxr-xr-x  TOUSI-Dongle
+drwxr-xr-x  Car-AI
+drwxr-xr-x  Air-Keyboard
 drwxr-xr-x  MAYA
 drwxr-xr-x  Drafuno
+drwxr-xr-x  Vanish
+drwxr-xr-x  Spidey-Cam
 drwxr-xr-x  Websites
 ```
 
@@ -320,17 +334,22 @@ drwxr-xr-x  Websites
 mithaighar-toufiq@github:~/projects$ cat building.txt
 
 TOUSI — agentic AI ecosystem, 25 specialised agents, one system
-TOUSI OS — custom Android-based operating system, AI at the core
+TOUSI OS — custom Android 15 / AOSP operating system in development, de-Googled, AI at the core
+280 Projects — Beginner 54, Intermediate 89, Advanced 57, Cybersecurity 50, AI 30, built in sequence
 AI Chatbots — for websites and WhatsApp
 Multi-Agent Systems — agents that work together
 Voice AI — voice assistants and voice control
 Automation — workflows that save time
-Projects — original projects, level by level, in sequence
-Cybersecurity Projects — defensive tools and labs
+Cybersecurity Projects — defensive tools and labs, authorized testing only
 TOUSI Robot — ESP32 companion robot with voice
+TOUSI Dongle — custom ESP32-S3 security research dongle for TOUSI OS (CC1101, NRF24, LoRa, IR, GPS, RFID), authorized lab testing
+Car AI — smart automotive interface and AI assistant
+Air Keyboard — gesture-controlled computing (Python, OpenCV, MediaPipe)
 MAYA — TV AI assistant
 Drafuno — AI design and engineering agent
-Websites — full-stack websites and portfolios for clients
+Vanish by Mithaighar Toufiq — Google Meet extension
+Spidey Cam — smart CCTV recording and search box (in development)
+Websites — full-stack websites and portfolios, incl. Taskin C (architect, Dubai) and Retro Spice Cafe
 ```
 
 ## `~/tech-stack`
@@ -352,12 +371,12 @@ TypeScript  JavaScript  Python  HTML  CSS  SQL
 ### `frameworks`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,postgres,mongodb" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind,sqlite,supabase" alt="Frameworks" />
 </p>
 
 ```text
-React  Next.js  Node.js  FastAPI  Tailwind
-PostgreSQL  MongoDB
+React  Next.js  Node.js  Express  FastAPI  Tailwind
+SQLite  Supabase
 ```
 
 ### `developer-tools`
@@ -392,7 +411,7 @@ mithaighar-toufiq@github:~$ collaboration --accepted
 [YES] Full-stack websites
 [YES] Portfolios
 
-Contact: LinkedIn, Instagram, Gmail, Discord
+Contact: LinkedIn, Instagram, Gmail, Discord, Telegram, X
 ```
 
 ---
