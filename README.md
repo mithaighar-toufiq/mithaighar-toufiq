@@ -34,6 +34,7 @@ Welcome to the terminal of Mithaighar Toufiq.
 
 ```yaml
 name: Mithaighar Toufiq
+full_name: Mithaighar Mohammad Toufiq
 
 roles:
   - Full-Stack Developer
