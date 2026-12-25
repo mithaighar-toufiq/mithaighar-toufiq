@@ -57,6 +57,8 @@ languages:
   - Malayalam
 
 family_businesses:
+  - ASTRA Roofing Sheets
+  - MGM Engineering Works
 
 education: Preparing for BCA in Cybersecurity and Cloud (2027)
 
